@@ -1,0 +1,7 @@
+bcrypt
+mysql-connector-python
+python-dotenv
+sendgrid
+google-auth-oauthlib
+requests
+Pillow

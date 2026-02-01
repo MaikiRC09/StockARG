@@ -1,0 +1,5 @@
+.env
+email.env
+sesion.json
+logs/
+__pycache__/
